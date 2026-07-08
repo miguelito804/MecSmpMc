@@ -1,0 +1,70 @@
+# =====================================================
+# SISTEMA DE BAÚ DE KITS / CRATES
+# =====================================================
+
+# Comando para o Admin criar o baú físico no chão
+command /criarkit <text>:
+    permission: op.ban
+    permission message: §c[!] Apenas administradores podem criar baús de kits.
+    description: Cria um baú de kit no local atual.
+    usage: §cUse: /criarkit <nome_do_kit> (Ex: /criarkit inicial)
+    trigger:
+        set {_nome} to arg-1
+        
+        # Define o bloco abaixo ou no local do jogador como um Baú
+        set block at player's location to chest
+        
+        # Salva a localização desse baú na memória do servidor com o nome do kit
+        set {kit_bau::%_nome%} to player's location
+        
+        send "§a§l[✔] §7Baú do Kit §e%{_nome}% §7criado com sucesso onde você está pisando!" to player
+        play sound "block.anvil.use" with volume 0.5 and pitch 1 to player
+
+# Comando para o Admin gerar a Chave Especial do Kit
+command /darchave <player> <text>:
+    permission: op.ban
+    permission message: §c[!] Você não tem permissão para gerar chaves.
+    description: Dá uma chave especial de kit para um jogador.
+    usage: §cUse: /darchave <jogador> <nome_do_kit>
+    trigger:
+        set {_target} to arg-1
+        set {_nome} to arg-2
+        
+        # Cria o item físico da chave especial
+        give 1 tripwire hook named "§6§lChave Especial: §e%_nome%" with lore "§7Use esta chave no baú do", "§7Kit §e%_nome% §7para resgatar!" to {_target}
+        
+        send "§a§l[✔] §7Você deu uma Chave do Kit §e%{_nome}% §7para §f%{_target}%§7." to player
+        send "§a§l[🎁] §7Você recebeu uma §6§lChave Especial §7para o Kit §e%{_nome}%§7!" to {_target}
+        play sound "entity.item.pickup" with volume 0.5 and pitch 1.5 to {_target}
+
+# =====================================================
+# DETECTOR DE ABERTURA DO BAÚ
+# =====================================================
+on right click on chest:
+    # Loop para verificar se o baú clicado corresponde a algum kit registrado
+    loop {kit_bau::*}:
+        if event-location is loop-value:
+            # Cancela a abertura normal do baú para o jogador não roubar os itens de dentro
+            cancel event
+            
+            # Pega o nome do kit baseado no registro correspondente
+            set {_kit_nome} to loop-index
+            
+            # Verifica se o jogador está segurando a chave correta
+            if player's tool is tripwire hook named "§6§lChave Especial: §e%{_kit_nome}%":
+                
+                # Remove 1 chave do inventário do jogador
+                remove 1 of player's tool from player's inventory
+                
+                send "§a§l[✔] §aVocê usou sua chave e resgatou o Kit §e%{_kit_nome}%§a!" to player
+                play sound "block.chest.open" with volume 1 and pitch 1 to player
+                
+                # Executa o comando que entrega o kit para o jogador
+                # Aqui você integra com o seu plugin de kits (Ex: EssentialsX)
+                execute console command "/kit %{_kit_nome}% %player%"
+                stop
+            else:
+                # Se o jogador não tiver a chave na mão, barra a entrada
+                send "§c[!] Você precisa segurar a §6§lChave Especial: §e%{_kit_nome}% §cpara abrir este baú!" to player
+                play sound "block.chest.locked" with volume 0.5 and pitch 1 to player
+                stop

@@ -1,0 +1,23 @@
+# =====================================================
+# SISTEMA DE ESCONDER NICK COM EFEITO EMBARALHADO (§k)
+# =====================================================
+
+command /escondernick:
+    permission: admin.escondernick
+    permission message: §cVocê não tem permissão para usar este comando.
+    trigger:
+        # Define o nome acima da cabeça do jogador para o efeito embaralhado
+        set player's nametag to "§kXXXXXX"
+        send "§a§lNICK » §eSeu nick agora está escondido com o efeito §k§lEMBARALHADO§e!" to player
+
+command /mostrarnick:
+    permission: admin.escondernick
+    permission message: §cVocê não tem permissão para usar este comando.
+    trigger:
+        # Reseta o nome acima da cabeça para o nick original do jogador
+        reset player's nametag
+        send "§c§lNICK » §7Seu nick voltou ao normal e está visível novamente." to player
+
+# Garante que o nick volte ao normal se o jogador deslogar, para não bugar
+on quit:
+    reset player's nametag

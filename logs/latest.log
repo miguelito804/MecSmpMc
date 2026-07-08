@@ -1,0 +1,255 @@
+[20:30:36] [ServerMain/INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.2+10-LTS; Microsoft Microsoft-13053558) on Linux 6.8.0-1052-azure (amd64)
+[20:30:36] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.4-232-ver/1.21.4@12d8fe0 (2025-06-09T10:15:42Z) for Minecraft 1.21.4
+[20:30:37] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[20:30:38] [ServerMain/INFO]: [PluginInitializerManager] Initialized 14 plugins
+[20:30:38] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (14):
+ - Citizens (2.0.37-SNAPSHOT (build 3714)), DeluxeMenus (1.14.1-Release), Essentials (2.21.2), Geyser-Spigot (2.10.1-SNAPSHOT), LuckPerms (5.5.53), NametagEditX (5.0.0), PlaceholderAPI (2.12.3), SimpleRanks (1.5.2), Skript (2.15.2), TAB (6.1.0), Vault (1.7.3-b131), connect (0.7.5), floodgate (2.2.5-SNAPSHOT (b138-fc99cfc)), simpleclans-PLUS (1.5.1)
+[20:30:42] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[20:30:44] [ServerMain/INFO]: Loaded 1370 recipes
+[20:30:44] [ServerMain/INFO]: Loaded 1481 advancements
+[20:30:44] [ServerMain/INFO]: [MCTypeRegistry] Initialising converters for DataConverter...
+[20:30:44] [ServerMain/INFO]: [MCTypeRegistry] Finished initialising converters for DataConverter in 384.1ms
+[20:30:45] [Server thread/INFO]: Starting minecraft server version 1.21.4
+[20:30:45] [Server thread/INFO]: Loading properties
+[20:30:45] [Server thread/INFO]: This server is running Paper version 1.21.4-232-ver/1.21.4@12d8fe0 (2025-06-09T10:15:42Z) (Implementing API version 1.21.4-R0.1-SNAPSHOT)
+[20:30:45] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[20:30:45] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[20:30:45] [Server thread/INFO]: Using 4 threads for Netty based IO
+[20:30:45] [Server thread/INFO]: [MoonriseCommon] Paper is using 1 worker threads, 1 I/O threads
+[20:30:45] [Server thread/INFO]: [ChunkTaskScheduler] Chunk system is using population gen parallelism: true
+[20:30:46] [Server thread/INFO]: Default game type: SURVIVAL
+[20:30:46] [Server thread/INFO]: Generating keypair
+[20:30:46] [Server thread/INFO]: Starting Minecraft server on *:25575
+[20:30:46] [Server thread/INFO]: Using epoll channel type
+[20:30:46] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[20:30:46] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
+[20:30:46] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loading 5 libraries... please wait
+[20:30:47] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/MecSmpMc/libraries/ch/ethz/globis/phtree/phtree/2.8.1/phtree-2.8.1.jar
+[20:30:47] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/MecSmpMc/libraries/org/joml/joml/1.10.8/joml-1.10.8.jar
+[20:30:47] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/MecSmpMc/libraries/it/unimi/dsi/fastutil/8.5.15/fastutil-8.5.15.jar
+[20:30:47] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/MecSmpMc/libraries/net/kyori/adventure-platform-bukkit/4.3.3/adventure-platform-bukkit-4.3.3.jar
+[20:30:47] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/MecSmpMc/libraries/net/kyori/adventure-platform-api/4.3.3/adventure-platform-api-4.3.3.jar
+[20:30:47] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/MecSmpMc/libraries/net/kyori/adventure-text-serializer-bungeecord/4.3.3/adventure-text-serializer-bungeecord-4.3.3.jar
+[20:30:47] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/MecSmpMc/libraries/net/kyori/adventure-text-serializer-legacy/4.13.1/adventure-text-serializer-legacy-4.13.1.jar
+[20:30:47] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/MecSmpMc/libraries/net/kyori/adventure-nbt/4.13.1/adventure-nbt-4.13.1.jar
+[20:30:47] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/MecSmpMc/libraries/net/kyori/examination-api/1.3.0/examination-api-1.3.0.jar
+[20:30:47] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/MecSmpMc/libraries/net/kyori/examination-string/1.3.0/examination-string-1.3.0.jar
+[20:30:47] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/MecSmpMc/libraries/org/jetbrains/annotations/24.0.1/annotations-24.0.1.jar
+[20:30:47] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/MecSmpMc/libraries/net/kyori/adventure-text-serializer-gson/4.13.1/adventure-text-serializer-gson-4.13.1.jar
+[20:30:47] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/MecSmpMc/libraries/net/kyori/adventure-text-serializer-gson-legacy-impl/4.13.1/adventure-text-serializer-gson-legacy-impl-4.13.1.jar
+[20:30:47] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/MecSmpMc/libraries/net/kyori/adventure-platform-facet/4.3.3/adventure-platform-facet-4.3.3.jar
+[20:30:47] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/MecSmpMc/libraries/net/kyori/adventure-platform-viaversion/4.3.3/adventure-platform-viaversion-4.3.3.jar
+[20:30:47] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/MecSmpMc/libraries/net/kyori/adventure-text-minimessage/4.17.0/adventure-text-minimessage-4.17.0.jar
+[20:30:47] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/MecSmpMc/libraries/net/kyori/adventure-api/4.17.0/adventure-api-4.17.0.jar
+[20:30:47] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library /workspaces/MecSmpMc/libraries/net/kyori/adventure-key/4.17.0/adventure-key-4.17.0.jar
+[20:30:47] [Server thread/INFO]: [LuckPerms] Loading server plugin LuckPerms v5.5.53
+[20:30:47] [Server thread/INFO]: [LuckPerms] Loading configuration...
+[20:30:47] [Server thread/INFO]: [Vault] Loading server plugin Vault v1.7.3-b131
+[20:30:47] [Server thread/INFO]: [PlaceholderAPI] Loading server plugin PlaceholderAPI v2.12.3
+[20:30:47] [Server thread/INFO]: [floodgate] Loading server plugin floodgate v2.2.5-SNAPSHOT (b138-fc99cfc)
+[20:30:48] [Server thread/WARN]: [floodgate] en_ is not a supported Floodgate language.
+[20:30:48] [Server thread/INFO]: [floodgate] Took 828ms to boot Floodgate
+[20:30:48] [Server thread/INFO]: [Citizens] Loading server plugin Citizens v2.0.37-SNAPSHOT (build 3714)
+[20:30:48] [Server thread/INFO]: [Geyser-Spigot] Loading server plugin Geyser-Spigot v2.10.1-SNAPSHOT
+[20:30:48] [Server thread/WARN]: [Geyser-Spigot] *********************************************
+[20:30:48] [Server thread/WARN]: [Geyser-Spigot] 
+[20:30:48] [Server thread/WARN]: [Geyser-Spigot] This server appears to be running behind a Velocity proxy! Remove the Geyser plugin from this server and install Geyser only on your proxy.
+[20:30:48] [Server thread/WARN]: [Geyser-Spigot] Please visit the setup guide for help with configuring Geyser: https://geysermc.org/wiki/geyser/setup/
+[20:30:48] [Server thread/WARN]: [Geyser-Spigot] 
+[20:30:48] [Server thread/WARN]: [Geyser-Spigot] *********************************************
+[20:30:48] [Server thread/INFO]: [TAB] Loading server plugin TAB v6.1.0
+[20:30:48] [Server thread/INFO]: [connect] Loading server plugin connect v0.7.5
+[20:30:49] [Server thread/WARN]: [connect] en_ is not a supported language.
+[20:30:49] [Server thread/INFO]: [connect] Took 1,184ms to boot Connect
+[20:30:49] [Server thread/INFO]: [NametagEditX] Loading server plugin NametagEditX v5.0.0
+[20:30:49] [Server thread/INFO]: [SimpleRanks] Loading server plugin SimpleRanks v1.5.2
+[20:30:49] [Server thread/INFO]: [Skript] Loading server plugin Skript v2.15.2
+[20:30:49] [Server thread/INFO]: [Essentials] Loading server plugin Essentials v2.21.2
+[20:30:49] [Server thread/INFO]: [simpleclans-PLUS] Loading server plugin simpleclans-PLUS v1.5.1
+[20:30:49] [Server thread/INFO]: [DeluxeMenus] Loading server plugin DeluxeMenus v1.14.1-Release
+[20:30:49] [Server thread/WARN]: [DeluxeMenus] Could not setup a NMS hook for your server version! The following Item options will not work: nbt_int, nbt_ints, nbt_string and nbt_strings.
+[20:30:49] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[20:30:49] [Server thread/INFO]: [LuckPerms] Enabling LuckPerms v5.5.53
+[20:30:50] [Server thread/INFO]:         __    
+[20:30:50] [Server thread/INFO]:   |    |__)   LuckPerms v5.5.53
+[20:30:50] [Server thread/INFO]:   |___ |      Running on Bukkit - Paper
+[20:30:50] [Server thread/INFO]: 
+[20:30:50] [Server thread/INFO]: [LuckPerms] Loading storage provider... [H2]
+[20:30:50] [Server thread/INFO]: [LuckPerms] Loading internal permission managers...
+[20:30:50] [Server thread/INFO]: [LuckPerms] Performing initial data load...
+[20:30:50] [Server thread/INFO]: [LuckPerms] Successfully enabled. (took 1113ms)
+[20:30:50] [Server thread/INFO]: [Vault] Enabling Vault v1.7.3-b131
+[20:30:50] [Server thread/INFO]: [Vault] [Economy] Essentials Economy found: Waiting
+[20:30:50] [Server thread/INFO]: [Vault] [Permission] SuperPermissions loaded as backup permission system.
+[20:30:50] [Server thread/INFO]: [Vault] Enabled Version 1.7.3-b131
+[20:30:50] [Server thread/INFO]: [LuckPerms] Registered Vault permission & chat hook.
+[20:30:50] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[20:30:50] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[20:30:50] [Server thread/WARN]: Whilst this makes it possible to use Velocity, unless access to your server is properly restricted, it also opens up the ability for hackers to connect with any username they choose.
+[20:30:50] [Server thread/WARN]: Please see https://docs.papermc.io/velocity/security for further information.
+[20:30:50] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[20:30:50] [Server thread/INFO]: Preparing level "world"
+[20:30:51] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[20:30:51] [Server thread/INFO]: Preparing spawn area: 0%
+[20:30:52] [Server thread/INFO]: Preparing spawn area: 0%
+[20:30:52] [Server thread/INFO]: Preparing spawn area: 0%
+[20:30:52] [Server thread/INFO]: Time elapsed: 1286 ms
+[20:30:52] [Server thread/INFO]: Preparing start region for dimension minecraft:the_nether
+[20:30:52] [Server thread/INFO]: Preparing spawn area: 0%
+[20:30:53] [Server thread/INFO]: Time elapsed: 286 ms
+[20:30:53] [Server thread/INFO]: Preparing start region for dimension minecraft:the_end
+[20:30:53] [Server thread/INFO]: Preparing spawn area: 0%
+[20:30:53] [Server thread/INFO]: Time elapsed: 125 ms
+[20:30:53] [Server thread/INFO]: [PlaceholderAPI] Enabling PlaceholderAPI v2.12.3
+[20:30:53] [Server thread/INFO]: [PlaceholderAPI] Fetching available expansion information...
+[20:30:53] [Server thread/INFO]: [floodgate] Enabling floodgate v2.2.5-SNAPSHOT (b138-fc99cfc)
+[20:30:54] [Server thread/INFO]: [Citizens] Enabling Citizens v2.0.37-SNAPSHOT (build 3714)
+[20:30:54] [Server thread/INFO]: [Citizens] Using mojmapped server, avoiding server package checks
+[20:30:54] [Server thread/INFO]: [Citizens] Loaded 0 templates.
+[20:30:54] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: citizensplaceholder [1.0.0]
+[20:30:54] [Server thread/INFO]: [Citizens] Loaded economy handling via Vault.
+[20:30:54] [Server thread/INFO]: [Geyser-Spigot] Enabling Geyser-Spigot v2.10.1-SNAPSHOT
+[20:30:54] [Server thread/INFO]: [Geyser-Spigot] Disabling Geyser-Spigot v2.10.1-SNAPSHOT
+[20:30:54] [Server thread/INFO]: [TAB] Enabling TAB v6.1.0
+[20:30:54] [Server thread/INFO]: [TAB] Found NMS implementation: me.neznamy.tab.platforms.bukkit.paper_1_21_4.NMSImplementationProvider
+[20:30:55] [Server thread/INFO]: [TAB] Enabled in 376ms
+[20:30:55] [Server thread/INFO]: [connect] Enabling connect v0.7.5
+[20:30:55] [Server thread/INFO]: [connect] Endpoint name: macmc
+[20:30:55] [Server thread/INFO]: [connect] Your public address: macmc.play.minekube.net
+[20:30:55] [Server thread/INFO]: [NametagEditX] Enabling NametagEditX v5.0.0
+[20:30:55] [Server thread/INFO]: [NametagEditX] Found LuckPerms! Hooking in.
+[20:30:55] [Server thread/INFO]: [NametagEditX] Found PlaceholderAPI! Hooking in.
+[20:30:55] [Server thread/INFO]: [SimpleRanks] Enabling SimpleRanks v1.5.2
+[20:30:55] [connect-http-worker-2-1/INFO]: [connect] A new version of Connect is available: 0.10.0 (current: 0.7.5)
+[20:30:55] [connect-http-worker-2-1/INFO]: [connect] Download: https://github.com/minekube/connect-java/releases/latest
+[20:30:55] [Server thread/INFO]: [SimpleRanks] Loaded all ranks: [Player]
+[20:30:55] [Server thread/INFO]: [SimpleRanks] Loaded all groups: [Default]
+[20:30:55] [Server thread/INFO]: [SimpleRanks] Starting update check...
+[20:30:55] [Server thread/INFO]: [SimpleRanks] Loading Metrics...
+[20:30:55] [Server thread/INFO]: [SimpleRanks] Starting up...
+[20:30:55] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: sr [1.5.2]
+[20:30:55] [Server thread/INFO]: [SimpleRanks] Checking config...
+[20:30:55] [Server thread/INFO]: [SimpleRanks] Successful started Plugin version 1.5.2!
+[20:30:55] [Server thread/INFO]: [SimpleRanks] Plugin created by - [Silal]
+[20:30:55] [Server thread/INFO]: [SimpleRanks] Join our Community - https://hangar.papermc.io/Silal/SimpleRanks
+[20:30:55] [Server thread/INFO]: [Skript] Enabling Skript v2.15.2
+[20:30:55] [OkHttp https://watch-connect.minekube.net/.../INFO]: [connect] Started watching for new player sessions
+[20:30:56] [ForkJoinPool.commonPool-worker-1/INFO]: [Skript] A new version of Skript is available: 2.15.4 (you're currently running 2.15.2)
+[20:30:56] [ForkJoinPool.commonPool-worker-1/INFO]: Download it at: https://github.com/SkriptLang/Skript/releases/download/2.15.4/Skript-2.15.4.jar
+[20:30:58] [Server thread/INFO]: [Skript]  ~ created by & © Peter Güttinger aka Njol ~
+[20:30:58] [Server thread/INFO]: [Essentials] Enabling Essentials v2.21.2
+[20:30:59] [Server thread/ERROR]: [Essentials] You are running an unsupported server version!
+[20:30:59] [Server thread/INFO]: [Essentials] Attempting to convert old kits in config.yml to new kits.yml
+[20:30:59] [Server thread/INFO]: [Essentials] No kits found to migrate.
+[20:30:59] [Server thread/INFO]: [Essentials] Selected 1.17.1+ World Info Provider as the provider for WorldInfoProvider
+[20:30:59] [Server thread/INFO]: [Essentials] Selected 1.12.2+ Player Locale Provider as the provider for PlayerLocaleProvider
+[20:30:59] [Server thread/INFO]: [Essentials] Selected Paper Material Tag Provider as the provider for MaterialTagProvider
+[20:30:59] [Server thread/INFO]: [Essentials] Selected Reflection Online Mode Provider as the provider for OnlineModeProvider
+[20:30:59] [Server thread/INFO]: [Essentials] Selected 1.13+ Spawn Egg Provider as the provider for SpawnEggProvider
+[20:30:59] [Server thread/INFO]: [Essentials] Selected Paper Known Commands Provider as the provider for KnownCommandsProvider
+[20:30:59] [Server thread/INFO]: [Essentials] Selected Paper Biome Key Provider as the provider for BiomeKeyProvider
+[20:30:59] [Server thread/INFO]: [Essentials] Selected 1.21.4+ Sync Commands Provider as the provider for SyncCommandsProvider
+[20:30:59] [Server thread/INFO]: [Essentials] Selected Reflection Formatted Command Alias Provider as the provider for FormattedCommandAliasProvider
+[20:30:59] [Server thread/INFO]: [Essentials] Selected 1.14.4+ Persistent Data Container Provider as the provider for PersistentDataProvider
+[20:30:59] [Server thread/INFO]: [Essentials] Selected 1.20.6+ Potion Meta Provider as the provider for PotionMetaProvider
+[20:30:59] [Server thread/INFO]: [Essentials] Selected 1.14+ Sign Data Provider as the provider for SignDataProvider
+[20:30:59] [Server thread/INFO]: [Essentials] Selected 1.20.5+ Banner Data Provider as the provider for BannerDataProvider
+[20:30:59] [Server thread/INFO]: [Essentials] Selected Paper Container Provider as the provider for ContainerProvider
+[20:30:59] [Server thread/INFO]: [Essentials] Selected 1.8.3+ Spawner Item Provider as the provider for SpawnerItemProvider
+[20:30:59] [Server thread/INFO]: [Essentials] Selected Paper Server State Provider as the provider for ServerStateProvider
+[20:30:59] [Server thread/INFO]: [Essentials] Selected Paper Tick Count Provider as the provider for TickCountProvider
+[20:30:59] [Server thread/INFO]: [Essentials] Selected 1.11+ Item Unbreakable Provider as the provider for ItemUnbreakableProvider
+[20:30:59] [Server thread/INFO]: [Essentials] Selected Legacy Biome Name Provider as the provider for BiomeNameProvider
+[20:30:59] [Server thread/INFO]: [Essentials] Selected 1.12+ Spawner Block Provider as the provider for SpawnerBlockProvider
+[20:30:59] [Server thread/INFO]: [Essentials] Selected 1.20.4+ Damage Event Provider as the provider for DamageEventProvider
+[20:30:59] [Server thread/INFO]: [Essentials] Selected 1.21+ InventoryView Interface ABI Provider as the provider for InventoryViewProvider
+[20:30:59] [Server thread/INFO]: [Essentials] Selected Paper Serialization Provider as the provider for SerializationProvider
+[20:30:59] [Server thread/INFO]: [Essentials] Loaded 43880 items from items.json.
+[20:30:59] [Server thread/INFO]: [Essentials] Using locale en
+[20:30:59] [Server thread/INFO]: [Essentials] ServerListPingEvent: Spigot iterator API
+[20:31:00] [Server thread/INFO]: [Essentials] Starting Metrics. Opt-out using the global bStats config.
+[20:31:00] [Server thread/INFO]: [Vault] [Economy] Essentials Economy hooked.
+[20:31:00] [Server thread/INFO]: [Essentials] Using Vault based permissions (LuckPerms)
+[20:31:00] [Server thread/INFO]: [simpleclans-PLUS] Enabling simpleclans-PLUS v1.5.1
+[20:31:00] [Server thread/INFO]: [simpleclans-PLUS] Active language set to: EN
+[20:31:00] [Server thread/INFO]: [simpleclans-PLUS] SimpleClans started with language: EN
+[20:31:00] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: simpleclans [1.5.1]
+[20:31:00] [Server thread/INFO]: [simpleclans-PLUS] [Simpleclan-PLUS] PlaceholderAPI Activated!
+[20:31:00] [Server thread/INFO]: [DeluxeMenus] Enabling DeluxeMenus v1.14.1-Release
+[20:31:00] [Server thread/INFO]: [DeluxeMenus] Successfully hooked into PlaceholderAPI!
+[20:31:00] [ForkJoinPool.commonPool-worker-1/INFO]: [Skript] Loaded 5442 aliases in 1976ms
+[20:31:00] [Server thread/INFO]: [DeluxeMenus] Successfully hooked into Vault!
+[20:31:00] [Server thread/WARN]: [DeluxeMenus] Found 'data' option for item: teststone in menu: basics_menu. This option is deprecated and will be removed soon. Please use 'damage' instead.
+[20:31:00] [Server thread/INFO]: [DeluxeMenus] 3 GUI menus loaded!
+[20:31:00] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: deluxemenus [1.14.1-Release]
+[20:31:00] [Server thread/INFO]: [DeluxeMenus] You are running the latest version of DeluxeMenus!
+[20:31:01] [Server thread/INFO]: [spark] Starting background profiler...
+[20:31:01] [Server thread/INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+[20:31:01] [Server thread/INFO]: Done preparing level "world" (10.386s)
+[20:31:01] [Server thread/INFO]: Running delayed init tasks
+[20:31:01] [Craft Scheduler Thread - 2 - Essentials/INFO]: [Essentials] Fetching version information...
+[20:31:01] [Craft Scheduler Thread - 3 - SimpleRanks/INFO]: [SimpleRanks] Your plugin is up to date!
+[20:31:01] [Server thread/INFO]: [Skript] Loading variables...
+[20:31:01] [Server thread/INFO]: [Skript] Loaded 0 variables in 0.0 seconds
+[20:31:01] [Craft Scheduler Thread - 1 - simpleclans-PLUS/INFO]: [simpleclans-PLUS] You are running the latest version (v1.5.1)
+[20:31:01] [Server thread/INFO]: [Skript] Line 23: (aviso.sk)
+[20:31:01] [Server thread/INFO]:     Can't understand this condition/effect: bungee broadcast ""
+[20:31:01] [Server thread/INFO]:     Line: bungee broadcast ""
+[20:31:01] [Server thread/INFO]:  
+[20:31:01] [Server thread/INFO]: [Skript] Line 24: (aviso.sk)
+[20:31:01] [Server thread/INFO]:     Can't understand this condition/effect: bungee broadcast "<#d154ff>&l|| <#9b30ff>&lMECSMPMC <#d154ff>&l|| &f%arg-1%"
+[20:31:01] [Server thread/INFO]:     Line: bungee broadcast "<#d154ff>&l|| <#9b30ff>&lMECSMPMC <#d154ff>&l|| &f%arg-1%"
+[20:31:01] [Server thread/INFO]:  
+[20:31:01] [Server thread/INFO]: [Skript] Line 25: (aviso.sk)
+[20:31:01] [Server thread/INFO]:     Can't understand this condition/effect: bungee broadcast ""
+[20:31:01] [Server thread/INFO]:     Line: bungee broadcast ""
+[20:31:01] [Server thread/INFO]:  
+[20:31:01] [Server thread/INFO]: [Skript] Line 10: (escondernick.sk)
+[20:31:01] [Server thread/INFO]:     Can't understand this condition/effect: set player's nametag to "&kXXXXXX"
+[20:31:01] [Server thread/INFO]:     Line: set player's nametag to "&kXXXXXX"
+[20:31:01] [Server thread/INFO]:  
+[20:31:01] [Server thread/INFO]: [Skript] Line 18: (escondernick.sk)
+[20:31:01] [Server thread/INFO]:     Can't understand this condition/effect: reset player's nametag
+[20:31:01] [Server thread/INFO]:     Line: reset player's nametag
+[20:31:01] [Server thread/INFO]:  
+[20:31:01] [Server thread/INFO]: [Skript] Line 18: (sistema_kits_crates.sk)
+[20:31:01] [Server thread/INFO]:     Can't understand this expression: _nome
+[20:31:01] [Server thread/INFO]:     Line: set {kit_bau::%_nome%} to player's location
+[20:31:01] [Server thread/INFO]:  
+[20:31:01] [Server thread/INFO]: [Skript] Line 34: (sistema_kits_crates.sk)
+[20:31:01] [Server thread/INFO]:     Can't understand this expression: _nome
+[20:31:01] [Server thread/INFO]:     Line: give 1 tripwire hook named "&6&lChave Especial: &e%_nome%" with lore "&7Use esta chave no baú do", "&7Kit &e%_nome% &7para resgatar!" to {_target}
+[20:31:01] [Server thread/INFO]:  
+[20:31:02] [Server thread/INFO]: [Skript] Line 23: (escondernick.sk)
+[20:31:02] [Server thread/INFO]:     Can't understand this condition/effect: reset player's nametag
+[20:31:02] [Server thread/INFO]:     Line: reset player's nametag
+[20:31:02] [Server thread/INFO]:  
+[20:31:02] [Server thread/INFO]: [Skript] Line 20: (menubussola.sk)
+[20:31:02] [Server thread/INFO]:     List is missing 'and' or 'or', defaulting to 'and': "&7Clique para entrar no mundo Survival.", "", "&eClique para teleportar!"
+[20:31:02] [Server thread/INFO]:     Line: set slot 11 of player's current inventory to diamond sword named "&a&lSURVIVAL" with lore "&7Clique para entrar no mundo Survival.", "", "&eClique para teleportar!"
+[20:31:02] [Server thread/INFO]:  
+[20:31:02] [Server thread/INFO]: [Skript] Line 21: (menubussola.sk)
+[20:31:02] [Server thread/INFO]:     List is missing 'and' or 'or', defaulting to 'and': "&7Clique para minerar e lutar.", "", "&eClique para teleportar!"
+[20:31:02] [Server thread/INFO]:     Line: set slot 13 of player's current inventory to iron pickaxe named "&6&lMINA PVP" with lore "&7Clique para minerar e lutar.", "", "&eClique para teleportar!"
+[20:31:02] [Server thread/INFO]:  
+[20:31:02] [Server thread/INFO]: [Skript] Line 22: (menubussola.sk)
+[20:31:02] [Server thread/INFO]:     List is missing 'and' or 'or', defaulting to 'and': "&7Entre no mapa de eventos ativos.", "", "&eClique para teleportar!"
+[20:31:02] [Server thread/INFO]:     Line: set slot 15 of player's current inventory to golden apple named "&e&lMUNDO EVENTO" with lore "&7Entre no mapa de eventos ativos.", "", "&eClique para teleportar!"
+[20:31:02] [Server thread/INFO]:  
+[20:31:02] [Server thread/INFO]: [Skript] Loaded 7 scripts with a total of 18 structures in 0.6 seconds
+[20:31:02] [Server thread/INFO]: [Skript] Finished loading.
+[20:31:02] [Server thread/INFO]: [Essentials] Essentials found a compatible payment resolution method: Vault Compatibility Layer (v1.7.3-b131)!
+[20:31:02] [Server thread/INFO]: [Citizens] Loaded 0 NPCs.
+[20:31:02] [Server thread/INFO]: Done (26.345s)! For help, type "help"
+[20:31:02] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: vault [1.8.3]
+[20:31:02] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: player [2.0.9]
+[20:31:02] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: essentials [1.5.2]
+[20:31:02] [Craft Scheduler Thread - 1 - Vault/INFO]: [Vault] Checking for Updates ... 
+[20:31:02] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: luckperms [5.4-R2]
+[20:31:02] [Server thread/INFO]: 4 placeholder hook(s) registered!
+[20:31:02] [Craft Scheduler Thread - 2 - Essentials/WARN]: [Essentials] There is a new EssentialsX version available for download: 2.22.0.
+[20:31:02] [Craft Scheduler Thread - 2 - Essentials/WARN]: [Essentials] Download it here: https://essentialsx.net/downloads.html?branch=stable
+[20:31:02] [Craft Scheduler Thread - 1 - Vault/INFO]: [Vault] No new version available
+[20:32:47] [Server thread/INFO]: [connect] Connect tunneled player logged in as Zw9X (UUID: 64c80fc1-900e-393f-8dbc-fd930f1aad41)
+[20:32:48] [Server thread/INFO]: + Zw9X
+[20:32:48] [Server thread/INFO]: Zw9X[/172.16.34.186:0] logged in with entity id 49 at ([world]-42.09426268234497, 65.15814676123665, 110.75931014367859)

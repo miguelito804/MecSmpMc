@@ -1,0 +1,28 @@
+# =====================================================
+# SISTEMA DE AVISO GLOBAL COM AS CORES DA LOGO (HEX RGB)
+# =====================================================
+
+command /aviso [<text>]:
+    permission: op.ban
+    permission message: §c[!] Apenas administradores podem usar este comando.
+    description: Envia um aviso importante para todos os servidores da rede com estilo roxo/rosa.
+    trigger:
+        if arg-1 is not set:
+            send "§c[!] Use: /aviso <texto do anúncio>" to player
+            stop
+            
+        # Formatando o texto com o degradê roxo/rosa da imagem usando Hexadecimal (<#código>)
+        # <#d154ff> é o rosa brilhante da borda e <#6a0dad> é o roxo escuro de dentro.
+        
+        # Envia a mensagem formatada para TODO o servidor atual
+        broadcast ""
+        broadcast "<#d154ff>§l|| <#9b30ff>§lMECSMPMC <#d154ff>§l|| §f%arg-1%"
+        broadcast ""
+        
+        # Envia para todos os outros servidores via rede Bungee/Velocity
+        bungee broadcast ""
+        bungee broadcast "<#d154ff>§l|| <#9b30ff>§lMECSMPMC <#d154ff>§l|| §f%arg-1%"
+        bungee broadcast ""
+        
+        # Som de alerta para o administrador que enviou
+        play sound "block.note_block.chime" with volume 0.8 and pitch 1

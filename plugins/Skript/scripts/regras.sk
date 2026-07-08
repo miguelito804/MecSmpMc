@@ -1,0 +1,28 @@
+# ==========================================
+# 1. COMANDO /PVP TRUE (LIGA O COMBATE)
+# ==========================================
+command /pvp <text>:
+    permission: op
+    permission message: §cApenas administradores podem alterar o PvP!
+    trigger:
+        if arg 1 is "true":
+            # Altera a regra do mundo atual onde o ADM está
+            execute console command "mv modify set pvp true %player's world%"
+            broadcast "§a§l[Aviso] §fO PvP foi §e§lATIVADO §fno mundo %player's world%! Preparem-se!"
+            stop
+            
+        if arg 1 is "false":
+            execute console command "mv modify set pvp false %player's world%"
+            broadcast "§c§l[Aviso] §fO PvP foi §c§lDESATIVADO §fno mundo %player's world%! Área segura."
+            stop
+            
+        send "§cUse: /pvp true ou /pvp false" to player
+
+# ==========================================
+# 2. COMANDO /PVPFALSE (DESATIVA O COMBATE)
+# ==========================================
+command /pvpfalse:
+    permission: op
+    trigger:
+        execute console command "mv modify set pvp false %player's world%"
+        broadcast "§c§l[Aviso] §fO PvP foi §c§lDESATIVADO §fno mundo %player's world%! Área segura."

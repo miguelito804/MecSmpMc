@@ -1,0 +1,45 @@
+# ==========================================
+# MENU DE SELEÇÃO DE MODOS VIA BÚSSOLA
+# ==========================================
+
+# Entrega a bússola mágica no Slot 8 ao entrar no Lobby1
+on join:
+    if world of player is "Lobby1":
+        set slot 8 of player's inventory to compass named "§b§lSelecionar Modo" with lore "§7Clique para escolher para onde ir."
+
+# Cancela o teleporte nativo e abre o menu de escolha
+on right click with compass:
+    if world of player is "Lobby1":
+        if name of tool of player is "§b§lSelecionar Modo":
+            cancel event # Bloqueia o teleporte padrão da bússola do jogo
+            
+            # Abre o menu com 3 linhas (27 slots)
+            open chest inventory with 3 rows named "§8Selecione um Modo de Jogo" to player
+            
+            # Organiza os 3 modos nos slots do meio (11, 13 e 15)
+            set slot 11 of player's current inventory to diamond sword named "§a§lSURVIVAL" with lore "§7Clique para entrar no mundo Survival.", "", "§eClique para teleportar!"
+            set slot 13 of player's current inventory to iron pickaxe named "§6§lMINA PVP" with lore "§7Clique para minerar e lutar.", "", "§eClique para teleportar!"
+            set slot 15 of player's current inventory to golden apple named "§e§lMUNDO EVENTO" with lore "§7Entre no mapa de eventos ativos.", "", "§eClique para teleportar!"
+
+# Gerencia os cliques dentro do menu do Baú
+on inventory click:
+    if name of current inventory of player is "§8Selecione um Modo de Jogo":
+        cancel event # Impede o jogador de retirar os itens do menu
+        
+        # Clique no Survival (Slot 11)
+        if clicked slot is 11:
+            close player's inventory
+            execute player command "survival"
+            send "§a[MinaPvP] §eTeleportando para o §aSurvival§e..." to player
+            
+        # Clique na Mina PvP (Slot 13)
+        if clicked slot is 13:
+            close player's inventory
+            execute player command "minapvp"
+            send "§a[MinaPvP] §eTeleportando para a §6Mina PvP§e..." to player
+            
+        # Clique no Mundo Evento (Slot 15)
+        if clicked slot is 15:
+            close player's inventory
+            execute player command "evento"
+            send "§a[MinaPvP] §eTeleportando para o §eMundo Evento§e..." to player

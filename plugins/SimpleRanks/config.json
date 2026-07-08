@@ -1,0 +1,16 @@
+{
+  "defaultRank": "Player",
+  "defaultGroup": "Default",
+  "rankTimer": true,
+  "rank": {
+    "chatFormat": "%rank_color%%rank_dpname% \u00268»\u0026f %player_name%\u00268:\u00267 %message%",
+    "chatRank": true,
+    "teamSeparator": "»",
+    "teamRank": true,
+    "teamRankPlayerNameColor": "7",
+    "joinMessageFormat": "\u0026a+ %rank_color%%player_name%",
+    "quitMessageFormat": "\u0026c- %rank_color%%player_name%",
+    "joinMessage": true,
+    "quitMessage": true
+  }
+}

@@ -1,0 +1,32 @@
+# ==========================================
+# SISTEMA DE REPORTAR BUGS
+# ==========================================
+
+command /report bug [<text>]:
+    aliases: /bug
+    trigger:
+        # 1. Verifica se o jogador digitou o bug
+        if arg-1 is not set:
+            send "§c[Erro] Use: /report bug (descrição detalhada do bug)" to player
+            stop
+            
+        # 2. Evita mensagens muito curtas
+        if length of arg-1 is less than 5:
+            send "§c[Erro] Por favor, explique o bug com mais detalhes!" to player
+            stop
+            
+        # 3. Envia confirmação para o jogador
+        send "" to player
+        send "§a§l[OBRIGADO!] §eSeu relatório de bug foi enviado com sucesso!" to player
+        send "§7A staff analisará o problema o mais rápido possível." to player
+        send "" to player
+        
+        # 4. Avisa a Staff online (quem tem OP ou permissão de admin)
+        loop all players:
+            if loop-player is op:
+                send "§c§l[ALERTA DE BUG] §7%player%: §f%arg-1%" to loop-player
+            else if loop-player has permission "group.admin":
+                send "§c§l[ALERTA DE BUG] §7%player%: §f%arg-1%" to loop-player
+                
+        # 5. Salva o bug em um arquivo de texto (Log) para você não perder quando deslogar
+        log "[Jogador: %player%] [%now%] Bug: %arg-1%" to "bugs.log"

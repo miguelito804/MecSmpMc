@@ -1,0 +1,61 @@
+menu_title: '&6&lKITS'
+open_command:
+  - kits
+size: 27
+
+items:
+
+  inicial:
+    material: CHEST
+    slot: 10
+    display_name: '&a&lKit Inicial'
+    lore:
+      - '&7Kit para todos os jogadores'
+      - '&eClique para pegar'
+    left_click_commands:
+      - '[player] kit inicial'
+
+  vip:
+    material: DIAMOND_CHESTPLATE
+    slot: 12
+    display_name: '&b&lKit VIP'
+    lore:
+      - '&7Somente rank VIP'
+      - '&eClique para pegar'
+    view_requirement:
+      requirements:
+        vip:
+          type: has permission
+          permission: rank.vip
+    left_click_commands:
+      - '[player] kit vip'
+
+  elite:
+    material: NETHERITE_CHESTPLATE
+    slot: 14
+    display_name: '&5&lKit Elite'
+    lore:
+      - '&7Somente rank Elite'
+      - '&eClique para pegar'
+    view_requirement:
+      requirements:
+        elite:
+          type: has permission
+          permission: rank.elite
+    left_click_commands:
+      - '[player] kit elite'
+
+  copa:
+    material: NETHER_STAR
+    slot: 16
+    display_name: '&6&lKit Copa'
+    lore:
+      - '&7Somente rank Copa'
+      - '&eClique para pegar'
+    view_requirement:
+      requirements:
+        copa:
+          type: has permission
+          permission: rank.copa
+    left_click_commands:
+      - '[player] kit copa'

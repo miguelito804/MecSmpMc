@@ -1,0 +1,58 @@
+# ==========================================
+# ATALHOS DE MODO DE JOGO (GAMEMODE)
+# ==========================================
+
+# /gm 1 ou /gm1 -> Modo Criativo
+command /gm1:
+    permission: op
+    permission message: §cApenas administradores podem mudar o modo de jogo!
+    trigger:
+        set player's gamemode to creative
+        send "§a[Modo] Seu modo de jogo foi alterado para §eCriativo§a." to player
+
+command /gm <text>:
+    permission: op
+    permission message: §cApenas administradores podem mudar o modo de jogo!
+    trigger:
+        if arg 1 is "1":
+            set player's gamemode to creative
+            send "§a[Modo] Seu modo de jogo foi alterado para §eCriativo§a." to player
+        
+        # /gm 2 -> Modo Sobrevivência
+        else if arg 1 is "2":
+            set player's gamemode to survival
+            send "§a[Modo] Seu modo de jogo foi alterado para §eSobrevivência§a." to player
+            
+        # /gm 3 -> Modo Espectador
+        else if arg 1 is "3":
+            set player's gamemode to spectator
+            send "§a[Modo] Seu modo de jogo foi alterado para §eEspectador§a." to player
+            
+        # /gm 4 -> Modo Aventura
+        else if arg 1 is "4":
+            set player's gamemode to adventure
+            send "§a[Modo] Seu modo de jogo foi alterado para §eAventura§a." to player
+            
+        else:
+            send "§cUse: /gm (1/2/3/4)" to player
+
+# /gm2 -> Atalho direto para Sobrevivência
+command /gm2:
+    permission: op
+    trigger:
+        set player's gamemode to survival
+        send "§a[Modo] Seu modo de jogo foi alterado para §eSobrevivência§a." to player
+
+# /gm3 -> Atalho direto para Espectador
+command /gm3:
+    permission: op
+    trigger:
+        set player's gamemode to spectator
+        send "§a[Modo] Seu modo de jogo foi alterado para §eEspectador§a." to player
+
+# /gm4 -> Atalho direto para Aventura
+command /gm4:
+    permission: op
+    trigger:
+        set player's gamemode to adventure
+        send "§a[Modo] Seu modo de jogo foi alterado para §eAventura§a." to player
